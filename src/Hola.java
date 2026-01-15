@@ -5,6 +5,6 @@ public class Hola {
 
         System.out.println("holaaaaaaaaaaaaaaaaaaaaa2");
         System.out.println("holaaaaaaaaaaaaaaaaaaaaa2");
-        System.out.println("holaaaaaaaaaaaaaaaaaaaaa2");
+        System.out.println("holaaaaaaaaaaaaaaaaaaaaa2");System.out.println("holaaaaaaaaaaaaaaaaaaaaa2");System.out.println("holaaaaaaaaaaaaaaaaaaaaa2");System.out.println("holaaaaaaaaaaaaaaaaaaaaa2");System.out.println("holaaaaaaaaaaaaaaaaaaaaa2");
     }
 }
